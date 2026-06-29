@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Abdallah's Search Hub</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 50px; text-align: center; }
+        form { display: inline-block; border: 1px solid #ccc; padding: 20px; border-radius: 10px; }
+        input, select, button { padding: 10px; margin: 5px; font-size: 16px; }
+        button { background-color: #007bff; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+
+    <h1>Universal Search Hub</h1>
+    <p>Search across my GitHub, Gmail, or the whole Web</p>
+
+    <form action="Search" method="GET" target="_blank">
+        
+        <input type="text" name="q" placeholder="Enter keyword..." required>
+
+        <select name="platform">
+            <option value="google">Google Web</option>
+            <option value="github">My GitHub Repos</option>
+            <option value="gmail">My Gmail Inbox</option>
+        </select>
+
+        <button type="submit">Search Now</button>
+        
+    </form>
+
+</body>
+</html>
